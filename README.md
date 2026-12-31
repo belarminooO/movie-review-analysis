@@ -59,9 +59,6 @@ The comparison shows that the way a problem is formulated changes what we can co
   <em>Weights of the linear model for each word and bigram</em>
 </div>
 
-> [!NOTE]
-> The notebook is written in Portuguese.
-
 ### Built With
 
 * ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
