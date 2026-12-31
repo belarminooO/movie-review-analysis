@@ -10,9 +10,9 @@
     <a href="#about-the-project"><strong>Explore the Documentation »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/belarminooO/AA_TP2/issues">Report Bug</a>
+    <a href="https://github.com/belarminooO/movie-review-analysis/issues">Report Bug</a>
     ·
-    <a href="https://github.com/belarminooO/AA_TP2/issues">Request Feature</a>
+    <a href="https://github.com/belarminooO/movie-review-analysis/issues">Request Feature</a>
   </p>
 </div>
 
@@ -143,8 +143,8 @@ flowchart LR
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/belarminooO/AA_TP2.git
-   cd AA_TP2
+   git clone https://github.com/belarminooO/movie-review-analysis.git
+   cd movie-review-analysis
    ```
 2. Install the packages
    ```bash
@@ -173,7 +173,7 @@ Run all the cells of `TP2.ipynb`. The dataset is in `imdbFull.p`. A full run tak
 
 Belarmino Sacate - [LinkedIn Profile](https://www.linkedin.com/in/belarmino-sacate-1b830037b/) - [GitHub Profile](https://github.com/belarminooO)
 
-Project Link: [https://github.com/belarminooO/AA_TP2](https://github.com/belarminooO/AA_TP2)
+Project Link: [https://github.com/belarminooO/movie-review-analysis](https://github.com/belarminooO/movie-review-analysis)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
